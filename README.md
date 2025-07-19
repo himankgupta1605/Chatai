@@ -1,1 +1,0 @@
-# chatai_card_game
